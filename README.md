@@ -1,0 +1,13 @@
+user_query
+    ↓
+generate_response()
+    ↓
+fact_checker()
+    ↓
+consistency_checker()
+    ↓
+conciseness_agent()
+    ↓
+style_agent()
+    ↓
+final_reviewer()
